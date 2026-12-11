@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105732986922512385"
+      ],
+      "media_source_tweet_id": [
+        "2105733290682667324"
+      ]
+    },
+    "author_id": "2094681707052212224",
+    "conversation_id": "2105881971293663626",
+    "created_at": "2026-10-02T04:46:02.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T05:46:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105881971293663626"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 49,
+          "start": 35,
+          "tag": "mandyxchester"
+        },
+        {
+          "end": 66,
+          "start": 50,
+          "tag": "BrawlStarsArtㅤㅤ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2073035436054753280",
+          "start": 3,
+          "username": "yumissx1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qYizsMLxYI",
+          "end": 90,
+          "expanded_url": "https://x.com/yumissx1/status/2105733290682667324/photo/1",
+          "media_key": "3_2105732986922512385",
+          "start": 67,
+          "url": "https://t.co/qYizsMLxYI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105881971293663626",
+    "lang": "ru",
+    "media_metadata": [
+      {
+        "media_key": "3_2105732986922512385"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105733290682667324",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yumissx1: ок смотрите мб хммм\n\n#mandyxchester #BrawlStarsArtㅤㅤ https://t.co/qYizsMLxYI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3660,
+        "media_key": "3_2105732986922512385",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkQ_rVWsAEg9pf.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105732986922512385"
+          ],
+          "media_source_tweet_id": [
+            "2105733290682667324"
+          ]
+        },
+        "author_id": "2094681707052212224",
+        "conversation_id": "2105881971293663626",
+        "created_at": "2026-10-02T04:46:02.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T05:46:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105881971293663626"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 49,
+              "start": 35,
+              "tag": "mandyxchester"
+            },
+            {
+              "end": 66,
+              "start": 50,
+              "tag": "BrawlStarsArtㅤㅤ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2073035436054753280",
+              "start": 3,
+              "username": "yumissx1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qYizsMLxYI",
+              "end": 90,
+              "expanded_url": "https://x.com/yumissx1/status/2105733290682667324/photo/1",
+              "media_key": "3_2105732986922512385",
+              "start": 67,
+              "url": "https://t.co/qYizsMLxYI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105881971293663626",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "3_2105732986922512385"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105733290682667324",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yumissx1: ок смотрите мб хммм\n\n#mandyxchester #BrawlStarsArtㅤㅤ https://t.co/qYizsMLxYI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105732986922512385"
+          ]
+        },
+        "author_id": "2073035436054753280",
+        "conversation_id": "2105733290682667324",
+        "created_at": "2026-10-01T18:55:13.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T19:55:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105733290682667324"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 21,
+              "tag": "mandyxchester"
+            },
+            {
+              "end": 52,
+              "start": 36,
+              "tag": "BrawlStarsArtㅤㅤ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qYizsMLxYI",
+              "end": 76,
+              "expanded_url": "https://x.com/yumissx1/status/2105733290682667324/photo/1",
+              "media_key": "3_2105732986922512385",
+              "start": 53,
+              "url": "https://t.co/qYizsMLxYI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105733290682667324",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "3_2105732986922512385"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 1383,
+          "like_count": 247,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "ок смотрите мб хммм\n\n#mandyxchester #BrawlStarsArtㅤㅤ https://t.co/qYizsMLxYI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-09-01T07:01:05.000Z",
+        "description": "我是菜菜，二号机已坠机，请帮我寻回互关｜od自伤｜傻福精神病休学中｜坚定的爱乱TV｜我的灵魂相伴@kurokisama_TvT｜乱乱你带我走吧｜直fo是喜欢泥💖｜防炸小号@roder_6vfjp",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 48,
+                "username": "kurokisama_TvT"
+              },
+              {
+                "end": 97,
+                "start": 85,
+                "username": "roder_6vfjp"
+              }
+            ]
+          }
+        },
+        "id": "2094681707052212224",
+        "is_identity_verified": false,
+        "location": "在世界中心呼唤爱的野兽",
+        "most_recent_tweet_id": "2105881971293663626",
+        "name": "菜菜警官3.0",
+        "pinned_tweet_id": "2102380357089890734",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094681707052212224/1789392369",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094966278272458752/JCHJlUlU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 690,
+          "following_count": 395,
+          "like_count": 2190,
+          "listed_count": 1,
+          "media_count": 63,
+          "tweet_count": 689
+        },
+        "url": "",
+        "username": "nanahime1cpc",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-03T13:26:31.000Z",
+        "description": "tgc:@manumiiich\n||she/her||♪♫*•♪",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 4,
+                "username": "manumiiich"
+              }
+            ]
+          }
+        },
+        "id": "2073035436054753280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105855455494852936",
+        "name": "yumissx",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2073035436054753280/1783114690",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105762953332928512/At_sab6D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 18,
+          "like_count": 55,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "yumissx1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
